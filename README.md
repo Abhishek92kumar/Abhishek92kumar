@@ -37,10 +37,6 @@
  <h5/>• Contact: abhishek92kumar92@gmail.com
 </div>
 
-
-
-
-
 </div>
 
 <br>
@@ -88,7 +84,7 @@
 ## I am on facebook 🥳
 ### @AbhishekKumarSir
 
-<img width="1200" height="500" alt="Untitled design (9)" src="https://github.com/user-attachments/assets/5e4493f8-ef6a-4c63-a94d-fce08b36bae1" />
+<img width="1200" height="500" alt="Untitled design (9)" src="https://github.com/user-attachments/assets/456e6c6d-1528-4b00-8337-cec89dfb8394" />
 <a href="https://www.facebook.com/AbhishekKumarSir" target="_blank">
 <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/>
 </a>
@@ -199,7 +195,7 @@
 
 <p>
 
-<a href="mailto:fayaz7rg@gmail.com">
+<a href="mailto:abhishek92kumar92@gmail.com">
 <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 </p>
