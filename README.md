@@ -86,10 +86,10 @@
 <br/>
 
 ## I am on facebook 🥳
-### @nawaf-rayhan
+### @AbhishekKumarSir
 
 <img width="1200" height="500" alt="Untitled design (9)" src="https://github.com/user-attachments/assets/5e4493f8-ef6a-4c63-a94d-fce08b36bae1" />
-<a href="https://www.facebook.com/profile.php?id=61567500516238" target="_blank">
+<a href="https://www.facebook.com/AbhishekKumarSir" target="_blank">
 <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/>
 </a>
 <br/>
