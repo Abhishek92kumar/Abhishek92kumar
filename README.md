@@ -1,80 +1,229 @@
-## Hi there 👋
+<div align="center">
 
-<svg xmlns='http://www.w3.org/2000/svg'
-    xmlns:xlink='http://www.w3.org/1999/xlink'
-    viewBox='0 0 600 50'
-    style='background-color: #00000000;'
-    width='600px' height='50px'>
+# Nawaf Rayhan
 
-    <style>
-@font-face {
-  font-family: 'Fira Code';
-  font-style: normal;
-  font-weight: 600;
-  font-display: fallback;
-  src: url(data:font/truetype;base64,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) format('truetype');
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&random=false&width=600&lines=Fullstack+MERN+Developer;Learning+Exellence+In+AI+%7C+ML;Problem+Solver+%26+Innovator;Building+the+Future+%F0%9F%9A%80" alt="Typing SVG" />
+
+<br/>
+<br/>
+
+
+![Profile Views](https://komarev.com/ghpvc/?username=nawaf-rayhan585&color=00d9ff&style=for-the-badge&label=PROFILE+VIEWS)
+[![GitHub followers](https://img.shields.io/github/followers/Nawaf-Rayhan585?style=for-the-badge&color=00d9ff&labelColor=1c1c1c)](https://github.com/Nawaf-Rayhan585)
+[![GitHub stars](https://img.shields.io/github/stars/Nawaf-Rayhan585?style=for-the-badge&color=00d9ff&labelColor=1c1c1c)](https://github.com/Nawaf-Rayhan585)
+
+</div>
+
+---
+
+<div align="">
+  
+## 🎯 About Me
+
+<img align="right" alt="Coding" width="400" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExamo1NXJ5cmhlN25jcXE3dnlibDg2NHRrcjFtOTlsaWduN2lybHd3ZyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/WFZvB7VIXBgiz3oDXE/giphy.gif">
+
+#### I'm a Full-Stack Developer passionate about building intelligent, scalable, and user-friendly applications. With strong experience in the MERN stack (MongoDB, Express.js, React, and Node.js), I develop modern web solutions that combine clean design, responsive interfaces, and efficient backend systems.
+#### My primary focus is now Artificial Intelligence and Machine Learning, where I work on developing AI-powered applications, computer vision systems, automation tools, and intelligent software solutions. I enjoy building projects with Python, YOLO, deep learning models, and modern AI frameworks to solve real-world problems through data and automation.
+#### I'm constantly exploring new AI technologies, experimenting with machine learning models, and integrating intelligent features into web applications. My goal is to bridge the gap between AI and modern software development by creating solutions that are both powerful and practical.
+
+<br>
+
+ <h5/>• Currently: Building AI-powered applications, automation tools, and modern web experiences.
+<br>
+ <h5/>• Working With: Artificial Intelligence, Machine Learning, Computer Vision, and Full-Stack Development.
+<br>
+ <h5/>• Focus: Solving real-world problems through technology while writing clean, reliable, and scalable code.
+<br>
+ <h5/>• Contact: fayaz7rg@gmail.com
+</div>
+
+
+
+
+
+</div>
+
+<br>
+
+
+<div align="center">
+
+## 🛠️ Tech Stack
+
+### 🌐 Frontend
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,bootstrap,figma" />
+</p>
+
+### ⚙️ Backend
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi" />
+</p>
+
+### 🗄️ Database
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql" />
+</p>
+
+### 🔧 Tools & Platforms
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,vercel,netlify,aws,npm" />
+  <img height="48" src="https://go-skill-icons.vercel.app/api/icons?i=n8n" />
+</p>
+
+### 🤖 AI/ML
+<p>
+  <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,scikitlearn" />
+</p>
+
+</div>
+
+---
+
+<div align="center">
+
+  
+<br/>
+
+## I am on facebook 🥳
+### @nawaf-rayhan
+
+<img width="1200" height="500" alt="Untitled design (9)" src="https://github.com/user-attachments/assets/5e4493f8-ef6a-4c63-a94d-fce08b36bae1" />
+<a href="https://www.facebook.com/profile.php?id=61567500516238" target="_blank">
+<img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/>
+</a>
+<br/>
+
+  
+## 🏆 My Certifications
+
+<div align="center">
+  <table>
+    <tr>
+      <td><img src="https://image2url.com/images/1765034450792-5c7ede5f-8a2e-4ab2-9d92-e3367a5a1b9e.png" width="400" alt="Certificate 1"/></td>
+      <td><img src="https://image2url.com/images/1765034629822-bd62b289-c130-4557-b5f8-630c50156820.png" width="400" alt="Certificate 2"/></td>
+      <td><img src="https://image2url.com/images/1765034900357-3b13f8be-2cc6-4aa8-a683-d6e1e4c5359d.png" width="400" alt="Certificate 3"/></td>
+    </tr>
+  </table>
+</div>
+<br/>
+<div class="badge-base LI-profile-badge" data-locale="en_US" data-size="large" data-theme="light" data-type="HORIZONTAL" data-vanity="nawaf-rayhan" data-version="v1"><a class="badge-base__link LI-simple-link" href="https://bd.linkedin.com/in/nawaf-rayhan?trk=profile-badge">Nawaf Rayhan</a></div>
+        <br/>      
+### Other Achivements:
+• Coding Marathon Event In High School: Ranked 3rd 🥉
+
+<br/>
+
+
+
+## 📊 GitHub Analytics
+
+<!-- <div align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Nawaf-Rayhan585&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=00d9ff&icon_color=00d9ff&text_color=c9d1d9"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nawaf-Rayhan585&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d9ff&text_color=c9d1d9"/>
+</div> -->
+
+<br>
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Nawaf-Rayhan585&theme=tokyonight&hide_border=true&background=0d1117&stroke=00d9ff&ring=00d9ff&fire=00d9ff&currStreakLabel=00d9ff" alt="GitHub Streak" />
+</div>
+
+<br>
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Nawaf-Rayhan585&theme=tokyonight" alt="Profile Summary" />
+</div>
+
+</details>
+
+</div>
+
+---
+
+<div align="center">
+
+## 🌟 Featured Projects
+
+<table>
+<tr>
+<td width="50%">
+<h3 align="center">🚀 Fullstack MERN Bloging Website</h3>
+<div align="center">
+<img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExczU3dmZhMG05M3Z6eXNoZXU5MXU4ZzJmdG9qdmh3aGc1eXFqanJpbiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/fcU03QTYVVcJs1jKIa/giphy.gif" width="200" alt="Project Alpha"/>
+<br><br>
+<p>
+<a href="https://github.com/Nawaf-Rayhan585/MERN-Blog-project-Frontend" target="_blank">
+<img src="https://img.shields.io/badge/Source%20Code-1c1c1c?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p>
+</div>
+</td>
+<td width="50%">
+<h3 align="center">🎯 AI/ML (RAG) Document Assistant</h3>
+<div align="center">
+<img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExZmt3Zmdpb28wMml0dGkzdHUyNmN3dGZoa3ZiMzc5MXU3dWwxN2N0NiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/SlKBbQNNZNfcPRWYW7/giphy.gif" width="225" alt="Project Beta"/>
+<br><br>
+<p>
+<a href="https://github.com/Nawaf-Rayhan585/AI-Doc-Q-A-RAG" target="_blank">
+<img src="https://img.shields.io/badge/Source%20Code-1c1c1c?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p>
+</div>
+</td>
+</tr>
+</table>
+
+</div>
+
+---
+
+<div align="center">
+
+## 🌐 Connect & Collaborate
+
+<p>
+<a href="https://nawaf585.netlify.app" target="_blank">
+<img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"/>
+</a>
+<a href="https://leetcode.com/u/Nawaf-Rayhan2/" target="_blank">
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
+</a>
+<a href="https://www.facebook.com/profile.php?id=61567500516238" target="_blank">
+<img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/>
+</a>
+<a href="https://www.fiverr.com/nawaf_rayhan/make-custom-website-with-mern-stack" target="_blank">
+<img src="https://img.shields.io/badge/Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr"/>
+</a>
+</p>
+
+<p>
+
+<a href="mailto:fayaz7rg@gmail.com">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+</p>
+
+</div>
+
+---
+
+<div align="center">
+
+## 💡 What I Can Help You With
+
+```javascript
+const nawafRayhan = {
+    expertise: ["JavaScript", "React", "Node.js", "MERN Stack", "Python", "AI Development"],
+    services: ["Full Stack Development", "API Design", "Database Architecture", "AI Integration"],
+    motto: "Turning ideas into digital reality, one line of code at a time ✨"
 }
-</style>
+```
 
-                <path id='path0'>
-                            <!-- Single line -->
-                                <animate id='d0' attributeName='d' begin='0s;d3.end'
-                    dur='4000ms' fill='remove'
-                    values='m0,25 h0 ; m0,25 h600 ; m0,25 h600 ; m0,25 h0' keyTimes='0;0.6;0.85;1' />
-                    </path>
-    <text font-family='"Fira Code", monospace' fill='#00D9FF' font-size='28'
-        dominant-baseline='middle'
-        x='50%' text-anchor='middle'
-        letter-spacing='normal'>
-        <textPath xlink:href='#path0'>
-            Fullstack MERN Developer
-        </textPath>
-    </text>
-        <path id='path1'>
-                            <!-- Single line -->
-                                <animate id='d1' attributeName='d' begin='d0.end'
-                    dur='4000ms' fill='remove'
-                    values='m0,25 h0 ; m0,25 h600 ; m0,25 h600 ; m0,25 h0' keyTimes='0;0.6;0.85;1' />
-                    </path>
-    <text font-family='"Fira Code", monospace' fill='#00D9FF' font-size='28'
-        dominant-baseline='middle'
-        x='50%' text-anchor='middle'
-        letter-spacing='normal'>
-        <textPath xlink:href='#path1'>
-            Learning Exellence In AI | ML
-        </textPath>
-    </text>
-        <path id='path2'>
-                            <!-- Single line -->
-                                <animate id='d2' attributeName='d' begin='d1.end'
-                    dur='4000ms' fill='remove'
-                    values='m0,25 h0 ; m0,25 h600 ; m0,25 h600 ; m0,25 h0' keyTimes='0;0.6;0.85;1' />
-                    </path>
-    <text font-family='"Fira Code", monospace' fill='#00D9FF' font-size='28'
-        dominant-baseline='middle'
-        x='50%' text-anchor='middle'
-        letter-spacing='normal'>
-        <textPath xlink:href='#path2'>
-            Problem Solver &amp; Innovator
-        </textPath>
-    </text>
-        <path id='path3'>
-                            <!-- Single line -->
-                                <animate id='d3' attributeName='d' begin='d2.end'
-                    dur='4000ms' fill='remove'
-                    values='m0,25 h0 ; m0,25 h600 ; m0,25 h600 ; m0,25 h0' keyTimes='0;0.6;0.85;1' />
-                    </path>
-    <text font-family='"Fira Code", monospace' fill='#00D9FF' font-size='28'
-        dominant-baseline='middle'
-        x='50%' text-anchor='middle'
-        letter-spacing='normal'>
-        <textPath xlink:href='#path3'>
-            Building the Future 🚀
-        </textPath>
-    </text>
-</svg>
+</div>
 
 
+</div>
 
 **Abhishek92kumar/Abhishek92kumar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
