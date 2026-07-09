@@ -1,6 +1,6 @@
 <div align="center">
 
-# Nawaf Rayhan
+# Abhishek Kumar
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&random=false&width=600&lines=Fullstack+MERN+Developer;Learning+Exellence+In+AI+%7C+ML;Problem+Solver+%26+Innovator;Building+the+Future+%F0%9F%9A%80" alt="Typing SVG" />
 
@@ -8,9 +8,9 @@
 <br/>
 
 
-![Profile Views](https://komarev.com/ghpvc/?username=nawaf-rayhan585&color=00d9ff&style=for-the-badge&label=PROFILE+VIEWS)
-[![GitHub followers](https://img.shields.io/github/followers/Nawaf-Rayhan585?style=for-the-badge&color=00d9ff&labelColor=1c1c1c)](https://github.com/Nawaf-Rayhan585)
-[![GitHub stars](https://img.shields.io/github/stars/Nawaf-Rayhan585?style=for-the-badge&color=00d9ff&labelColor=1c1c1c)](https://github.com/Nawaf-Rayhan585)
+![Profile Views](https://komarev.com/ghpvc/?username=Abhishek92kumar&color=00d9ff&style=for-the-badge&label=PROFILE+VIEWS)
+[![GitHub followers](https://img.shields.io/github/followers/Abhishek92kumar?style=for-the-badge&color=00d9ff&labelColor=1c1c1c)](https://github.com/Abhishek92kumar)
+[![GitHub stars](https://img.shields.io/github/stars/Abhishek92kumar?style=for-the-badge&color=00d9ff&labelColor=1c1c1c)](https://github.com/Abhishek92kumar)
 
 </div>
 
@@ -34,7 +34,7 @@
 <br>
  <h5/>• Focus: Solving real-world problems through technology while writing clean, reliable, and scalable code.
 <br>
- <h5/>• Contact: fayaz7rg@gmail.com
+ <h5/>• Contact: abhishek92kumar92@gmail.com
 </div>
 
 
@@ -107,7 +107,7 @@
   </table>
 </div>
 <br/>
-<div class="badge-base LI-profile-badge" data-locale="en_US" data-size="large" data-theme="light" data-type="HORIZONTAL" data-vanity="nawaf-rayhan" data-version="v1"><a class="badge-base__link LI-simple-link" href="https://bd.linkedin.com/in/nawaf-rayhan?trk=profile-badge">Nawaf Rayhan</a></div>
+<div class="badge-base LI-profile-badge" data-locale="en_US" data-size="large" data-theme="light" data-type="HORIZONTAL" data-vanity="nawaf-rayhan" data-version="v1"><a class="badge-base__link LI-simple-link" href="https://bd.linkedin.com/in/nawaf-rayhan?trk=profile-badge">Abhishek Kumar</a></div>
         <br/>      
 ### Other Achivements:
 • Coding Marathon Event In High School: Ranked 3rd 🥉
@@ -119,20 +119,20 @@
 ## 📊 GitHub Analytics
 
 <!-- <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Nawaf-Rayhan585&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=00d9ff&icon_color=00d9ff&text_color=c9d1d9"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nawaf-Rayhan585&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d9ff&text_color=c9d1d9"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Abhishek92kumar&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=00d9ff&icon_color=00d9ff&text_color=c9d1d9"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abhishek92kumar&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d9ff&text_color=c9d1d9"/>
 </div> -->
 
 <br>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Nawaf-Rayhan585&theme=tokyonight&hide_border=true&background=0d1117&stroke=00d9ff&ring=00d9ff&fire=00d9ff&currStreakLabel=00d9ff" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Abhishek92kumar&theme=tokyonight&hide_border=true&background=0d1117&stroke=00d9ff&ring=00d9ff&fire=00d9ff&currStreakLabel=00d9ff" alt="GitHub Streak" />
 </div>
 
 <br>
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Nawaf-Rayhan585&theme=tokyonight" alt="Profile Summary" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Abhishek92kumar&theme=tokyonight" alt="Profile Summary" />
 </div>
 
 </details>
@@ -153,7 +153,7 @@
 <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExczU3dmZhMG05M3Z6eXNoZXU5MXU4ZzJmdG9qdmh3aGc1eXFqanJpbiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/fcU03QTYVVcJs1jKIa/giphy.gif" width="200" alt="Project Alpha"/>
 <br><br>
 <p>
-<a href="https://github.com/Nawaf-Rayhan585/MERN-Blog-project-Frontend" target="_blank">
+<a href="https://github.com/Abhishek92kumar/MERN-Blog-project-Frontend" target="_blank">
 <img src="https://img.shields.io/badge/Source%20Code-1c1c1c?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 </p>
@@ -165,7 +165,7 @@
 <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExZmt3Zmdpb28wMml0dGkzdHUyNmN3dGZoa3ZiMzc5MXU3dWwxN2N0NiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/SlKBbQNNZNfcPRWYW7/giphy.gif" width="225" alt="Project Beta"/>
 <br><br>
 <p>
-<a href="https://github.com/Nawaf-Rayhan585/AI-Doc-Q-A-RAG" target="_blank">
+<a href="https://github.com/Abhishek92kumar/AI-Doc-Q-A-RAG" target="_blank">
 <img src="https://img.shields.io/badge/Source%20Code-1c1c1c?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 </p>
