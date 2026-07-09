@@ -182,7 +182,7 @@
 <a href="https://nawaf585.netlify.app" target="_blank">
 <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"/>
 </a>
-<a href="https://leetcode.com/u/Nawaf-Rayhan2/" target="_blank">
+<a href="https://leetcode.com/u/Abhishek92kumar" target="_blank">
 <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
 </a>
 <a href="https://www.facebook.com/AbhishekKumarSir" target="_blank">
